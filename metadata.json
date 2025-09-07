@@ -1,0 +1,5 @@
+{
+  "name": "Manga Chapter Creator",
+  "description": "An AI-powered tool to create manga chapters. Upload character sheets, describe your panels, and let AI generate the visuals for you. Export your completed chapter as a PDF or ZIP file.",
+  "requestFramePermissions": []
+}
